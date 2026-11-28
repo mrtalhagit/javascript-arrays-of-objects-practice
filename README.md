@@ -1,74 +1,73 @@
-# 🛒 JavaScript Practice — Arrays of Objects & Array Methods
+# 👨‍💼 JavaScript Practice — Objects, Arrays & Array Methods
 
 **Practical Coding Exercises | Beginner Level | JavaScript**
 
-A collection of JavaScript practice exercises focused on arrays of objects, functions, callback functions, and built-in array methods for working with structured data.
+A collection of JavaScript practice exercises focused on objects, arrays, functions, and built-in array methods for working with structured employee data.
 
 ---
 
 ## 🎯 Project Overview
 
-This repository documents my practice with **JavaScript Arrays of Objects, Functions, and Array Methods**.
+This repository documents my practice with **JavaScript Objects, Arrays, Functions, and Array Methods**.
 
-The goal of this practice session was to understand how to retrieve, filter, search, and calculate data from arrays of objects using JavaScript built-in methods.
+The goal of this practice session was to understand how to retrieve, filter, search, and calculate employee information using JavaScript built-in methods.
 
-I worked on a **Product Inventory Management System** consisting of 6 programming challenges involving product information, pricing, stock management, and inventory calculations.
+I worked on an **Employee Management System** consisting of 6 programming challenges involving employee details, salaries, departments, and employee records.
 
 ## 📚 Concepts Explored
 
 | Concept | Description |
 |---|---|
-| Arrays of Objects | Storing multiple objects inside an array |
+| Objects | Storing employee information using key-value pairs |
+| Arrays | Managing multiple employee records |
 | Functions | Creating reusable blocks of code |
 | Arrow Functions | Writing concise function expressions |
-| Callback Functions | Passing functions as arguments |
-| `map()` | Extracting product names from an array |
-| `filter()` | Finding products based on specific conditions |
-| `find()` | Searching for a product using its ID |
-| `reduce()` | Calculating the total inventory value |
-| Conditional Logic | Comparing product prices |
-| Object Properties | Accessing product information |
+| `map()` | Extracting employee names |
+| `filter()` | Finding employees based on conditions |
+| `find()` | Searching for an employee using ID |
+| `reduce()` | Calculating total salary and finding highest salary |
+| Conditional Logic | Comparing salaries and departments |
+| Object Properties | Accessing employee information |
 
 ## 💻 Challenges Completed
 
-I completed the following 6 programming challenges using a product inventory array.
+I completed the following 6 programming challenges using an employee records array.
 
 | # | Challenge | Description |
 |---|---|---|
-| 01 | Product Names | Get the names of all products using `map()` |
-| 02 | Expensive Products | Find products costing more than 10,000 using `filter()` |
-| 03 | Find Product by ID | Search for a specific product using `find()` |
-| 04 | Total Stock Value | Calculate the total value of available stock using `reduce()` |
-| 05 | Out of Stock Products | Find products with zero stock using `filter()` |
-| 06 | Most Expensive Product | Find the highest-priced product using `reduce()` |
+| 01 | Employee Names | Get the names of all employees using `map()` |
+| 02 | High Salary Employees | Find employees earning more than 50,000 using `filter()` |
+| 03 | Find Employee by ID | Search for an employee using `find()` |
+| 04 | Total Salary | Calculate the combined salary using `reduce()` |
+| 05 | IT Department Employees | Find all employees working in the IT department |
+| 06 | Highest Paid Employee | Find the employee with the highest salary using `reduce()` |
 
 ## 🧠 What I Practiced
 
 Through these exercises, I worked on understanding:
 
-- Creating and working with arrays of objects.
-- Accessing nested data structures and object properties.
-- Extracting specific information using `map()`.
-- Filtering objects based on conditions using `filter()`.
-- Searching for specific objects using `find()`.
-- Calculating inventory value using `reduce()`.
-- Comparing object properties to find the highest price.
+- Creating and accessing objects inside arrays.
+- Extracting employee information using `map()`.
+- Filtering employee records using specific conditions.
+- Searching for individual employees using `find()`.
+- Calculating total salaries using `reduce()`.
+- Comparing employee salaries to find the highest-paid employee.
 - Combining functions with array methods.
-- Using arrow functions and callback functions.
+- Improving logical thinking through practical problems.
 
 ## 📂 Project Structure
 
 The practice code is organized into a single JavaScript file.
 
 ```text
-javascript-arrays-of-objects-practice/
+javascript-employee-management-practice/
 │
-├── products.js
+├── employees.js
 │
 └── README.md
 ```
 
-*The JavaScript file contains the products array and all six practice solutions.*
+*The JavaScript file contains the employee records array and all six practice solutions.*
 
 ## ⚙️ How to Run
 
@@ -89,7 +88,7 @@ cd your-repository
 **3. Run the JavaScript file**
 
 ```bash
-node products.js
+node employees.js
 ```
 
 ## 🛠️ Technologies Used
@@ -100,12 +99,11 @@ node products.js
 
 ## 🎓 Key Takeaways
 
-- Improved understanding of arrays of objects.
-- Learned how to extract and filter data using array methods.
-- Practiced searching for objects using `find()`.
-- Understood how `reduce()` handles calculations and comparisons.
-- Learned how to calculate the total value of available inventory.
-- Improved problem-solving skills through practical coding challenges.
+- Improved understanding of objects and arrays.
+- Practiced retrieving and filtering structured data.
+- Learned to search and compare employee records.
+- Used `reduce()` for calculations and comparisons.
+- Improved problem-solving skills through practical coding exercises.
 
 ## 📊 Learning Progress
 
@@ -130,12 +128,12 @@ Continuing my JavaScript learning journey with:
 
 - More advanced array method exercises.
 - Understanding JSON in more detail.
-- Working with `JSON.parse()` and `JSON.stringify()`.
+- Practicing `JSON.parse()` and `JSON.stringify()`.
 - Solving more complex data manipulation problems.
-- Combining objects, arrays, and functions in practical projects.
+- Improving logical thinking through practical challenges.
 
 ---
 
 **Part of my Web Development Learning Journey.**
 
-*Learning to manipulate data is another step towards becoming a better developer.* 🚀
+*Every problem solved brings me one step closer to writing better code.* 🚀
