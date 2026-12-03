@@ -1,4 +1,4 @@
-# 👨‍💼 JavaScript Practice — Objects, Arrays & Array Methods :)
+# 👨‍💼 JavaScript Practice — Objects, Arrays & Array Methods.
 
 **Practical Coding Exercises | Beginner Level | JavaScript**
 
@@ -42,7 +42,7 @@ I completed the following 6 programming challenges using an employee records arr
 | 05 | IT Department Employees | Find all employees working in the IT department |
 | 06 | Highest Paid Employee | Find the employee with the highest salary using `reduce()` |
 
-## 🧠 What I Practiced
+## 🧠 What I Practiced....
 
 Through these exercises, I worked on understanding:
 
