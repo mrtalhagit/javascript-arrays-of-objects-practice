@@ -8,7 +8,9 @@ let products = [
     { id: 6, name: "USB Cable", price: 500, rating: 3.9, stock: 50 }
 ];
 
-// 1. Get all product names using map()
+
+
+// 1. Get all product names using map().
 
 let productNames = products.map((product) => {
     return product.name;
@@ -17,7 +19,7 @@ let productNames = products.map((product) => {
 console.log("Product Names:", productNames);
 
 
-// 2. Find products costing more than 5000
+// 2. Find products costing more than 5000.
 
 let expensiveProducts = products.filter((product) => {
     return product.price > 5000;
@@ -26,7 +28,7 @@ let expensiveProducts = products.filter((product) => {
 console.log("Expensive Products:", expensiveProducts);
 
 
-// 3. Find product with ID 4
+// 3. Find product with ID 4.
 
 let selectedProduct = products.find((product) => {
     return product.id === 4;
@@ -35,7 +37,7 @@ let selectedProduct = products.find((product) => {
 console.log("Selected Product:", selectedProduct);
 
 
-// 4. Calculate total price using reduce()
+// 4. Calculate total price using reduce().
 
 let totalPrice = products.reduce((total, product) => {
     return total + product.price;
@@ -44,7 +46,7 @@ let totalPrice = products.reduce((total, product) => {
 console.log("Total Price:", totalPrice);
 
 
-// 5. Calculate average rating using reduce()
+// 5. Calculate average rating using reduce().
 
 let totalRating = products.reduce((total, product) => {
     return total + product.rating;
@@ -55,7 +57,7 @@ let averageRating = totalRating / products.length;
 console.log("Average Rating:", averageRating);
 
 
-// 6. Sort products by highest price
+// 6. Sort products by highest price.
 
 let sortedProducts = [...products].sort((a, b) => {
     return b.price - a.price;
@@ -64,14 +66,14 @@ let sortedProducts = [...products].sort((a, b) => {
 console.log("Sorted Products:", sortedProducts);
 
 
-// 7. Get first three products using slice()
+// 7. Get first three products using slice().
 
 let firstThree = products.slice(0, 3);
 
 console.log("First Three Products:", firstThree);
 
 
-// 8. Find products with stock less than 10
+// 8. Find products with stock less than 10.
 
 let lowStock = products.filter((product) => {
     return product.stock < 10;
@@ -80,7 +82,7 @@ let lowStock = products.filter((product) => {
 console.log("Low Stock Products:", lowStock);
 
 
-// 9. Increase every product's price by 10%
+// 9. Increase every product's price by 10%.
 
 let updatedProducts = products.map((product) => {
     return {
