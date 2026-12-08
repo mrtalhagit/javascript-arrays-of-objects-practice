@@ -1,4 +1,4 @@
-# 👨‍💼 JavaScript Practice — Objects, Arrays & Array Methods.
+# 👨‍💼 JavaScript Practice — Objects, Arrays & Array Methods
 
 **Practical Coding Exercises | Beginner Level | JavaScript**
 
