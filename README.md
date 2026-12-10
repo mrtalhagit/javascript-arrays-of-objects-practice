@@ -1,73 +1,93 @@
-# 👨‍💼 JavaScript Practice — Objects, Arrays & Array Methods
+# 💻 JavaScript Practice — Arrays, Objects & Built-in Methods
 
 **Practical Coding Exercises | Beginner Level | JavaScript**
 
-A collection of JavaScript practice exercises focused on objects, arrays, functions, and built-in array methods for working with structured employee data.
+A collection of JavaScript practice exercises focused on arrays, objects, functions, array methods, and working with structured data.
 
 ---
 
 ## 🎯 Project Overview
 
-This repository documents my practice with **JavaScript Objects, Arrays, Functions, and Array Methods**.
+This repository documents my JavaScript learning and practice, focusing on **Arrays, Objects, Array Methods, and Data Manipulation**.
 
-The goal of this practice session was to understand how to retrieve, filter, search, and calculate employee information using JavaScript built-in methods.
+During these practice sessions, I explored different ways to store, access, search, filter, sort, and calculate data using JavaScript.
 
-I worked on an **Employee Management System** consisting of 6 programming challenges involving employee details, salaries, departments, and employee records.
+I also completed practical coding exercises, including an **Employee Management System**, to apply array methods and improve my problem-solving skills.
 
 ## 📚 Concepts Explored
 
 | Concept | Description |
 |---|---|
-| Objects | Storing employee information using key-value pairs |
-| Arrays | Managing multiple employee records |
-| Functions | Creating reusable blocks of code |
-| Arrow Functions | Writing concise function expressions |
-| `map()` | Extracting employee names |
-| `filter()` | Finding employees based on conditions |
-| `find()` | Searching for an employee using ID |
-| `reduce()` | Calculating total salary and finding highest salary |
-| Conditional Logic | Comparing salaries and departments |
-| Object Properties | Accessing employee information |
+| Arrays | Creating and managing collections of data |
+| Array Operations | Using `push()`, `pop()`, `shift()`, `unshift()`, `slice()`, and `splice()` |
+| `forEach()` | Iterating through array elements |
+| `map()` | Creating new arrays from existing data |
+| `filter()` | Selecting elements based on conditions |
+| `find()` | Searching for a specific element |
+| `reduce()` | Calculating totals and processing array data |
+| `some()` and `every()` | Checking conditions in arrays |
+| `sort()` | Sorting array elements |
+| Objects | Creating and managing key-value pairs |
+| Nested Objects | Working with objects inside other objects |
+| Arrays of Objects | Managing multiple structured records |
+| Object Methods | Exploring `Object.keys()`, `Object.values()`, and `Object.entries()` |
+| Spread Operator | Copying and combining arrays and objects |
+| Destructuring | Extracting values from arrays and objects |
+| `this` Keyword | Understanding object context |
+| Math and Date | Exploring JavaScript built-in objects |
+| JSON | Learning to convert and work with JSON data |
 
-## 💻 Challenges Completed
+## 💻 Practical Exercises
 
-I completed the following 6 programming challenges using an employee records array.
+### 01. Employee Management System
 
-| # | Challenge | Description |
+A collection of 6 coding challenges using an employee records array.
+
+| # | Challenge | Method |
 |---|---|---|
-| 01 | Employee Names | Get the names of all employees using `map()` |
-| 02 | High Salary Employees | Find employees earning more than 50,000 using `filter()` |
-| 03 | Find Employee by ID | Search for an employee using `find()` |
-| 04 | Total Salary | Calculate the combined salary using `reduce()` |
-| 05 | IT Department Employees | Find all employees working in the IT department |
-| 06 | Highest Paid Employee | Find the employee with the highest salary using `reduce()` |
+| 01 | Get all employee names | `map()` |
+| 02 | Find employees earning more than 50,000 | `filter()` |
+| 03 | Search for an employee by ID | `find()` |
+| 04 | Calculate total employee salaries | `reduce()` |
+| 05 | Find employees in the IT department | `filter()` |
+| 06 | Find the highest-paid employee | `reduce()` |
 
-## 🧠 What I Practiced....
+### 02. Product Management Practice
 
-Through these exercises, I worked on understanding:
+Worked with product records to practise:
 
-- Creating and accessing objects inside arrays.
-- Extracting employee information using `map()`.
-- Filtering employee records using specific conditions.
-- Searching for individual employees using `find()`.
-- Calculating total salaries using `reduce()`.
-- Comparing employee salaries to find the highest-paid employee.
+- Extracting product information.
+- Filtering products based on conditions.
+- Searching for specific products.
+- Calculating total prices and average ratings.
+- Sorting product data.
+- Working with arrays of objects.
+
+## 🧠 What I Practiced
+
+Through these exercises, I focused on:
+
+- Creating and accessing arrays and objects.
+- Using different array methods to manipulate data.
+- Working with objects inside arrays.
 - Combining functions with array methods.
-- Improving logical thinking through practical problems.
+- Performing calculations using `reduce()`.
+- Searching and filtering structured records.
+- Understanding how different JavaScript methods work together.
+- Improving logical thinking through practical coding problems.
 
 ## 📂 Project Structure
 
-The practice code is organized into a single JavaScript file.
-
 ```text
-javascript-employee-management-practice/
+javascript-practice/
 │
 ├── employees.js
+├── products.js
 │
 └── README.md
 ```
 
-*The JavaScript file contains the employee records array and all six practice solutions.*
+*The JavaScript files contain practice data and coding exercises.*
 
 ## ⚙️ How to Run
 
@@ -85,7 +105,7 @@ git clone https://github.com/your-username/your-repository.git
 cd your-repository
 ```
 
-**3. Run the JavaScript file**
+**3. Run a JavaScript file**
 
 ```bash
 node employees.js
@@ -97,14 +117,6 @@ node employees.js
 - Node.js
 - Visual Studio Code
 
-## 🎓 Key Takeaways
-
-- Improved understanding of objects and arrays.
-- Practiced retrieving and filtering structured data.
-- Learned to search and compare employee records.
-- Used `reduce()` for calculations and comparisons.
-- Improved problem-solving skills through practical coding exercises.
-
 ## 📊 Learning Progress
 
 | Topic | Status |
@@ -113,27 +125,34 @@ node employees.js
 | JavaScript Data Types | ✅ Completed |
 | Conditional Statements | ✅ Completed |
 | Loops | ✅ Completed |
-| Functions | ✅ Completed |
+| Functions | ✅ Practiced |
+| Arrays | ✅ Practiced |
 | Objects | ✅ Practiced |
 | Nested Objects | ✅ Practiced |
 | Arrays of Objects | ✅ Practiced |
-| Array Methods (`map`, `filter`, `find`, `reduce`) | ✅ Practiced |
-| `Object.values()` | ✅ Practiced |
-| JSON Fundamentals | 🔄 In Progress |
+| `map()`, `filter()`, `find()`, `reduce()` | ✅ Practiced |
+| `sort()` and `slice()` | ✅ Practiced |
+| Other Array Methods | 🔄 Learning |
+| Object Methods | 🔄 Learning |
+| Spread Operator & Destructuring | 🔄 Learning |
+| `this` Keyword | 🔄 Learning |
+| Math and Date | 🔄 Learning |
+| JSON (`parse()` and `stringify()`) | 🔄 In Progress |
 | DOM Manipulation | ⏳ Upcoming |
 
 ## 🗺️ What's Next?
 
 Continuing my JavaScript learning journey with:
 
-- More advanced array method exercises.
-- Understanding JSON in more detail.
-- Practicing `JSON.parse()` and `JSON.stringify()`.
-- Solving more complex data manipulation problems.
-- Improving logical thinking through practical challenges.
+- More practice with array and object methods.
+- Strengthening my understanding of the Spread Operator and Destructuring.
+- Practising JSON with `JSON.parse()` and `JSON.stringify()`.
+- Working on more complex data manipulation exercises.
+- Building small projects using the concepts I've learned.
+- Preparing to move towards DOM Manipulation.
 
 ---
 
 **Part of my Web Development Learning Journey.**
 
-*Every problem solved brings me one step closer to writing better code.* 🚀
+*Learning through practice, solving problems, and improving one step at a time.* 🚀
