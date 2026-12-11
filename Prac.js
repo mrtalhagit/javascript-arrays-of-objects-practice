@@ -10,7 +10,7 @@ let products = [
 
 
 
-// 1. Get all product names using map().
+// 1. Get all product names using map()
 
 let productNames = products.map((product) => {
     return product.name;
@@ -19,7 +19,7 @@ let productNames = products.map((product) => {
 console.log("Product Names:", productNames);
 
 
-// 2. Find products costing more than 5000.
+// 2. Find products costing more than 5000
 
 let expensiveProducts = products.filter((product) => {
     return product.price > 5000;
@@ -27,8 +27,7 @@ let expensiveProducts = products.filter((product) => {
 
 console.log("Expensive Products:", expensiveProducts);
 
-
-// 3. Find product with ID 4.
+// 3. Find product with ID 4
 
 let selectedProduct = products.find((product) => {
     return product.id === 4;
