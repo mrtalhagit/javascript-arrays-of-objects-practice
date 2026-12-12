@@ -56,7 +56,7 @@ let averageRating = totalRating / products.length;
 console.log("Average Rating:", averageRating);
 
 
-// 6. Sort products by highest price.
+// 6. Sort products by highest price
 
 let sortedProducts = [...products].sort((a, b) => {
     return b.price - a.price;
@@ -65,14 +65,14 @@ let sortedProducts = [...products].sort((a, b) => {
 console.log("Sorted Products:", sortedProducts);
 
 
-// 7. Get first three products using slice().
+// 7. Get first three products using slice()
 
 let firstThree = products.slice(0, 3);
 
 console.log("First Three Products:", firstThree);
 
 
-// 8. Find products with stock less than 10.
+// 8. Find products with stock less than 10
 
 let lowStock = products.filter((product) => {
     return product.stock < 10;
@@ -81,7 +81,7 @@ let lowStock = products.filter((product) => {
 console.log("Low Stock Products:", lowStock);
 
 
-// 9. Increase every product's price by 10%.
+// 9. Increase every product's price by 10%
 
 let updatedProducts = products.map((product) => {
     return {
